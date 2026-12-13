@@ -1,0 +1,90 @@
+Trained agent route (10 moves): DOWN -> DOWN -> RIGHT -> RIGHT -> RIGHT -> DOWN -> RIGHT -> RIGHT -> DOWN -> DOWN
+Total reward = 120, outcome = treasure
+
+Step 0  (key=no)
+A . . # . . 
+. # . . . P 
+. . . K # . 
+# . P . . . 
+. . . # P . 
+. # . . . T 
+
+Step 1  (key=no)
+. . . # . . 
+A # . . . P 
+. . . K # . 
+# . P . . . 
+. . . # P . 
+. # . . . T 
+
+Step 2  (key=no)
+. . . # . . 
+. # . . . P 
+A . . K # . 
+# . P . . . 
+. . . # P . 
+. # . . . T 
+
+Step 3  (key=no)
+. . . # . . 
+. # . . . P 
+. A . K # . 
+# . P . . . 
+. . . # P . 
+. # . . . T 
+
+Step 4  (key=no)
+. . . # . . 
+. # . . . P 
+. . A K # . 
+# . P . . . 
+. . . # P . 
+. # . . . T 
+
+Step 5  (key=yes)
+. . . # . . 
+. # . . . P 
+. . . A # . 
+# . P . . . 
+. . . # P . 
+. # . . . T 
+
+Step 6  (key=yes)
+. . . # . . 
+. # . . . P 
+. . . . # . 
+# . P A . . 
+. . . # P . 
+. # . . . T 
+
+Step 7  (key=yes)
+. . . # . . 
+. # . . . P 
+. . . . # . 
+# . P . A . 
+. . . # P . 
+. # . . . T 
+
+Step 8  (key=yes)
+. . . # . . 
+. # . . . P 
+. . . . # . 
+# . P . . A 
+. . . # P . 
+. # . . . T 
+
+Step 9  (key=yes)
+. . . # . . 
+. # . . . P 
+. . . . # . 
+# . P . . . 
+. . . # P A 
+. # . . . T 
+
+Step 10  (key=yes)
+. . . # . . 
+. # . . . P 
+. . . . # . 
+# . P . . . 
+. . . # P . 
+. # . . . A 

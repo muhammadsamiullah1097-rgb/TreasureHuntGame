@@ -1,0 +1,23 @@
+Map:
+S..#..
+.#...P
+...K#.
+#.P...
+...#P.
+.#...T
+
+Training Q-Learning agent ...
+
+Episode  1000 | eps=0.77 | avg reward(last 500)=  -56.2 | success=  5.6%
+Episode  2000 | eps=0.53 | avg reward(last 500)=   -6.8 | success= 27.2%
+Episode  3000 | eps=0.30 | avg reward(last 500)=   48.4 | success= 57.8%
+Episode  4000 | eps=0.07 | avg reward(last 500)=   98.8 | success= 87.0%
+Episode  5000 | eps=0.02 | avg reward(last 500)=  114.5 | success= 96.6%
+Episode  6000 | eps=0.02 | avg reward(last 500)=  116.9 | success= 98.2%
+
+=========== RESULTS (300 test episodes) ===========
+Random agent : success=  0.0%  pit= 88.7%  timeout= 11.3%  avg reward=  -89.7
+Q-Learning agent  : success=100.0%  pit=  0.0%  timeout=  0.0%  avg reward=  120.0  avg steps=10.0
+
+Trained agent route (10 moves): DOWN -> DOWN -> RIGHT -> RIGHT -> RIGHT -> DOWN -> RIGHT -> RIGHT -> DOWN -> DOWN
+Total reward = 120, outcome = treasure
